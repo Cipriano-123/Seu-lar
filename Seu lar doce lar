@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <title>alugue já</title>
+  </head>
+  <body>
+    <h1>sua casa seu conforto</h1>
+    <p>Encontre o lugar perfeito no Ceará!
+Nosso site conecta você às melhores opções de casas, hotéis e apartamentos para alugar em todo o estado. Com praticidade e rapidez, você compara preços, localizações e estilos para escolher o que combina com sua viagem ou estadia. Planeje sua experiência no Ceará com facilidade e segurança</p>
+  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <meta name="description" content="Agora ficou bem fácil pra alugar a sua casa e apartamentos">
+  <meta name="keywords content=hotel,casas,apartamentos">
+  <meta name="author" content="icaro cipriano de araújo"> </head>
+  <b>Vou te ajudar encotrar sua futura casa </b>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNL9iiw75i5BT7S41xNAUVDknyf_l7J-aolLn0vhTOIFiQOGgsULNGG5oL&s=10" width="400">
+  procure sua casa 
+    <input type="text" id="search-bar" placeholder="Busca">
+    
+  
+  <body>
